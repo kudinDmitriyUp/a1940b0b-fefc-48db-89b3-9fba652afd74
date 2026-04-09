@@ -64,27 +64,27 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg?_wi=1",
           imageAlt: "Flowers",
         },
         {
-          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg?_wi=2",
           imageAlt: "Flowers",
         },
         {
-          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg?_wi=3",
           imageAlt: "Flowers",
         },
         {
-          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg?_wi=4",
           imageAlt: "Flowers",
         },
         {
-          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg?_wi=5",
           imageAlt: "Flowers",
         },
         {
-          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g95126934c3e7c9d740de74a92a504ca04aca6c2e1c4989241fd5450ef26a775dd031ad33769d1fdbb4aa879b07f5d27c1dbcdd6a4f77d5b847f5df4f867fb2bb_1280.jpg?_wi=6",
           imageAlt: "Flowers",
         },
       ]}
