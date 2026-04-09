@@ -10,8 +10,8 @@ import { Raleway } from "next/font/google";
 
 
 export const metadata: Metadata = {
-  title: 'Lilu Flowers | Hand-Curated Floral Arrangements',
-  description: 'Experience the freshest hand-curated floral arrangements at Lilu Flowers. Beautiful bouquets for all occasions.',
+  title: 'priv',
+  description: 'sdfsdfsdfs',
   openGraph: {
     "title": "Lilu Flowers | Hand-Curated Floral Arrangements",
     "description": "Fresh and beautiful bouquets for all occasions.",
